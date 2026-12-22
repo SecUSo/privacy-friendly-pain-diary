@@ -8,13 +8,13 @@
     <string name="action_settings">Ajustes</string>
     <string name="action_main">Principal</string>
     <string name="action_tutorial">Guía</string>
-    <string name="navigation_drawer_open">Abrir el cajón de navegación</string>
-    <string name="navigation_drawer_close">Cerrar el cajón de navegación</string>
+    <string name="navigation_drawer_open">Abrir panel de navegación</string>
+    <string name="navigation_drawer_close">Cerrar panel de navegación</string>
     <!-- ### GENERAL ### -->
-    <string name="okay">Ok</string>
+    <string name="okay">Aceptar</string>
     <string name="back">Atrás</string>
     <string name="next">Siguiente</string>
-    <string name="skip">Omitir</string>
+    <string name="skip">Saltar</string>
     <string name="save">Guardar</string>
     <string name="save_error">No se ha podido guardar.</string>
     <string name="cancel">Cancelar</string>
@@ -62,7 +62,7 @@
     <string name="pref_reminder">Recordatorio diario</string>
     <string name="pref_reminder_time">Hora del recordatorio</string>
     <!-- ### TUTORIAL DIALOG ### -->
-    <string name="slide1_heading">¡Bienvenido/a!</string>
+    <string name="slide1_heading">¡Te damos la bienvenida!</string>
     <string name="slide1_text">Esta aplicación le permite le permite registrar diariamente su estado e intensidad, localización, naturaleza y duración del dolor que siente, así como la medicación que toma y notas adicionales.</string>
     <string name="slide2_heading">Nueva entrada del diario</string>
     <string name="slide2_text">La vista principal de esta aplicación es un calendario. Puede agregar una nueva entrada del diario seleccionando un día del calendario. Entonces la aplicación preguntará sobre su estado y el dolor que está sintiendo.</string>
